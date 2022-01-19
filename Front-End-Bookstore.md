@@ -11,6 +11,8 @@ na classe angular.json mudar:
 "inlineStyle": false,
 
 para rodar a aplicação:
-ng server
+ng serve
+
+
 
 
