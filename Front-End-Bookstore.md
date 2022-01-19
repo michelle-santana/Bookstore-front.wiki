@@ -13,6 +13,12 @@ na classe angular.json mudar:
 para rodar a aplicação:
 ng serve
 
+instalação material:
+ng add @angular/material
 
+criação de componentes:
+ng g c components/templates/header
 
+site angular material:
+https://material.angular.io/
 
