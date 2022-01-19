@@ -10,4 +10,7 @@ na classe angular.json mudar:
 "inlineTemplate": false,
 "inlineStyle": false,
 
+para rodar a aplicação:
+ng server
+
 
